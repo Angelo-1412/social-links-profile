@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Green: hsl(75, 94%, 57%);
+  --White: hsl(0, 0%, 100%);
+  --Grey700: hsl(0, 0%, 20%);
+  --Grey800: hsl(0, 0%, 12%);
+  --Grey900: hsl(0, 0%, 8%);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--Grey900);
+  position: relative;
+}
+
+p {
+  font-size: 0.875rem;
+  letter-spacing: 0.4px;
+}
+
+.social-profile-container {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  background-color: var(--Grey800);
+  padding: 2rem 1.5rem 0 1.5rem;
+}
+
+.social-profile-container img {
+  width: 70px;
+  border-radius: 35px;
+  margin-bottom: 1.5rem;
+}
+
+.social-textcontent {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.social-textcontent h1 {
+  color: var(--White);
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.location {
+  color: var(--Green);
+  font-weight: 600;
+  padding-top: 0.4rem;
+  padding-bottom: 1.2rem;
+}
+
+.description {
+  color: var(--White);
+  font-weight: 400;
+}
+
+.social-link {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 100%;
+  margin: 0 6rem;
+}
+
+.links {
+  border-radius: 5px;
+  text-decoration: none;
+  color: var(--White);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.4px;
+  padding: 0.8em 0;
+  background-color: var(--Grey700);
+  margin-bottom: 1rem;
+}
+
+.links:hover {
+  background-color: var(--Green);
+  color: black;
+}
+
+.attribution {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  justify-self: center;
+  color: var(--White);
+}
